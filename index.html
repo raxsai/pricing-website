@@ -4,415 +4,765 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pricing — Ashit Dey</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2304040f'/%3E%3Ctext x='50' y='68' font-family='Georgia, serif' font-size='50' font-weight='700' fill='%23C9A84C' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Video, brand, web, and content strategy — priced in clear tiers. Based in Dwarka, Delhi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
-:root{
-  --bg:#04040f;
-  --gold:#C9A84C;
-  --gold-lt:#E0C46A;
-  --crimson:#C41E3A;
-  --crimson-h:#E0142F;
-  --text:#F2EDE4;
-  --muted:rgba(242,237,228,0.58);
-  --glass:rgba(255,255,255,0.045);
-  --glass-hi:rgba(255,255,255,0.07);
-  --glass-bd:rgba(255,255,255,0.1);
-  --blur:blur(24px);
-  --blur-sm:blur(16px);
-}
-html{scroll-behavior:smooth;}
-body{
-  background:var(--bg);
-  color:var(--text);
-  font-family:'Cormorant Garamond',Georgia,serif;
-  overflow-x:hidden;
-  position:relative;
-  min-height:100vh;
-}
-/* subtle static vignette — no motion, no shapes */
-body::before{
-  content:'';
-  position:fixed;
-  inset:0;
-  z-index:0;
-  pointer-events:none;
-  background:
-    radial-gradient(ellipse 900px 600px at 15% -10%, rgba(201,168,76,.07), transparent 60%),
-    radial-gradient(ellipse 900px 600px at 90% 110%, rgba(196,30,58,.05), transparent 60%);
-}
-::-webkit-scrollbar{width:3px;}
-::-webkit-scrollbar-track{background:var(--bg);}
-::-webkit-scrollbar-thumb{background:var(--crimson);border-radius:2px;}
+  :root{
+    --bg:#08080c;
+    --bg-soft:#0c0c12;
+    --surface:#12121a;
+    --surface-2:#15151f;
+    --border:rgba(255,255,255,0.08);
+    --border-strong:rgba(255,255,255,0.16);
+    --text:#f3f3f6;
+    --text-muted:#93939f;
+    --text-dim:#5e5e6a;
+    --teal:#2fe6b4;
+    --teal-dim:rgba(47,230,180,0.10);
+    --purple:#8b5cf6;
+    --pink:#ec4899;
+    --grad:linear-gradient(135deg,#8b5cf6,#ec4899);
+    --radius:16px;
+  }
 
-.wrap{max-width:1180px;margin:0 auto;padding:0 48px;position:relative;z-index:2;}
-@media(max-width:768px){.wrap{padding:0 22px;}}
+  *{margin:0;padding:0;box-sizing:border-box;}
 
-/* TOP BAR */
-.topbar{display:flex;align-items:center;justify-content:space-between;padding:38px 0 0;}
-.tb-logo{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--gold);text-decoration:none;letter-spacing:-.02em;text-shadow:0 0 22px rgba(201,168,76,.3);}
-.tb-tag{font-family:'Space Mono',monospace;font-size:10px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase;}
+  html{scroll-behavior:smooth;}
 
-/* HERO */
-.phero{padding:80px 0 60px;text-align:center;}
-.p-eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.26em;color:var(--crimson);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;justify-content:center;gap:12px;}
-.p-eyebrow::before,.p-eyebrow::after{content:'';width:28px;height:1px;background:var(--crimson);}
-.p-h1{font-family:'Playfair Display',serif;font-size:clamp(36px,6vw,64px);font-weight:600;line-height:1.08;margin-bottom:18px;}
-.p-h1 em{color:var(--gold);font-style:italic;}
-.p-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,2vw,20px);color:var(--muted);font-style:italic;max-width:540px;margin:0 auto;line-height:1.6;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
 
-/* SECTIONS */
-.psec{padding:56px 0;}
-.psec-head{margin-bottom:40px;}
-.sec-lbl{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.26em;color:var(--crimson);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:10px;}
-.sec-lbl::before{content:'';width:28px;height:1px;background:var(--crimson);}
-.sec-h{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,42px);font-weight:600;line-height:1.1;}
-.sec-rule{border:none;border-top:1px solid rgba(255,255,255,.06);margin:56px 0;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
 
-/* LIQUID GLASS — every card */
-.pcard{
-  background:var(--glass);
-  backdrop-filter:var(--blur);
-  -webkit-backdrop-filter:var(--blur);
-  border:1px solid var(--glass-bd);
-  border-radius:22px;
-  padding:32px 26px;
-  position:relative;
-  overflow:hidden;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 20px 50px rgba(0,0,0,.28);
-  transition:all .4s cubic-bezier(.4,0,.2,1);
-}
-.pcard::before{
-  content:'';
-  position:absolute;
-  inset:0;
-  background:linear-gradient(135deg,rgba(255,255,255,.05) 0%,transparent 55%);
-  pointer-events:none;
-  border-radius:22px;
-}
-.pcard:hover{
-  border-color:rgba(201,168,76,.28);
-  transform:translateY(-5px);
-  background:var(--glass-hi);
-  box-shadow:0 24px 56px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.12);
-}
+  ::selection{background:var(--teal);color:#08080c;}
 
-.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
-@media(max-width:980px){.pgrid{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:560px){.pgrid{grid-template-columns:1fr;}}
+  :focus-visible{outline:2px solid var(--teal);outline-offset:3px;}
 
-.p-svc-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:600;margin-bottom:10px;color:var(--text);}
-.p-amt{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--gold);line-height:1;margin-bottom:4px;text-shadow:0 0 20px rgba(201,168,76,.25);}
-.p-unit{font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px;}
-.p-div{border:none;border-top:1px solid rgba(255,255,255,.08);margin:0 0 16px;}
-.p-list{list-style:none;}
-.p-list li{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--muted);padding:4px 0;display:flex;gap:8px;align-items:flex-start;line-height:1.45;}
-.p-list li::before{content:'—';color:var(--gold);flex-shrink:0;font-family:'Space Mono',monospace;font-size:9px;margin-top:5px;}
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+  }
 
-/* BUNDLE CARD */
-.pbundle{
-  background:rgba(201,168,76,.05);
-  backdrop-filter:var(--blur);
-  -webkit-backdrop-filter:var(--blur);
-  border:1.5px solid rgba(201,168,76,.3);
-  border-radius:26px;
-  padding:44px;
-  position:relative;
-  overflow:hidden;
-  box-shadow:0 0 60px rgba(201,168,76,.07),inset 0 1px 0 rgba(255,255,255,.08);
-  transition:all .4s;
-}
-.pbundle::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(201,168,76,.07) 0%,transparent 55%);pointer-events:none;}
-.pbundle:hover{border-color:rgba(201,168,76,.5);box-shadow:0 0 76px rgba(201,168,76,.12),inset 0 1px 0 rgba(255,255,255,.1);}
-.pb-badge{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.18em;color:#04040f;background:var(--gold);padding:6px 16px;border-radius:24px;display:inline-block;margin-bottom:22px;text-transform:uppercase;font-weight:700;}
-.pb-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;position:relative;z-index:1;}
-.pb-price{font-family:'Playfair Display',serif;font-size:clamp(44px,6.5vw,68px);font-weight:800;color:var(--gold);line-height:1;text-shadow:0 0 40px rgba(201,168,76,.35);}
-.pb-orig{font-family:'Space Mono',monospace;font-size:13px;color:rgba(242,237,228,.32);margin-top:8px;}
-@media(max-width:800px){.pb-grid{grid-template-columns:1fr;gap:26px;}.pbundle{padding:30px 24px;}}
+  .mono{
+    font-family:'Space Mono',monospace;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+  }
 
-/* FOOTER */
-footer{border-top:1px solid rgba(255,255,255,.06);padding:64px 0 40px;margin-top:40px;position:relative;z-index:2;}
-.ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;margin-bottom:48px;}
-.ft-brand-name{font-family:'Playfair Display',serif;font-size:34px;font-weight:700;color:var(--gold);text-shadow:0 0 26px rgba(201,168,76,.28);margin-bottom:6px;}
-.ft-brand-tag{font-family:'Space Mono',monospace;font-size:10px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;}
-.ft-info{display:flex;flex-direction:column;gap:14px;}
-.ft-item{display:flex;align-items:baseline;gap:14px;}
-.ft-lbl{font-family:'Space Mono',monospace;font-size:9px;color:var(--crimson);letter-spacing:.18em;text-transform:uppercase;min-width:90px;}
-.ft-val{font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--text);text-decoration:none;transition:color .3s;}
-a.ft-val:hover{color:var(--gold);}
-.ft-cta-wrap{text-align:center;padding:36px 0 8px;}
-.btn-gold{
-  background:var(--gold);
-  color:#04040f;
-  border:none;
-  padding:16px 42px;
-  font-family:'Space Mono',monospace;
-  font-size:11px;
-  letter-spacing:.14em;
-  text-transform:uppercase;
-  cursor:pointer;
-  text-decoration:none;
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  transition:all .3s;
-  border-radius:14px;
-  font-weight:700;
-  box-shadow:0 0 0 1px rgba(201,168,76,.5),inset 0 1px 0 rgba(255,255,255,.25);
-}
-.btn-gold:hover{background:var(--gold-lt);transform:translateY(-2px);box-shadow:0 14px 38px rgba(201,168,76,.4),0 0 0 1px rgba(224,196,106,.6),inset 0 1px 0 rgba(255,255,255,.3);}
-.ft-copy{text-align:center;font-family:'Space Mono',monospace;font-size:10px;color:rgba(255,255,255,.22);letter-spacing:.1em;margin-top:40px;}
-@media(max-width:640px){.ft-top{flex-direction:column;}}
+  .display{
+    font-family:'Space Grotesk',sans-serif;
+  }
 
-/* REVEAL */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
-.rv.vis{opacity:1;transform:translateY(0);}
+  .wrap{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(8,8,12,0.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px 28px;
+    max-width:1120px;
+    margin:0 auto;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:17px;
+  }
+  .brand .dot{
+    width:7px;height:7px;border-radius:50%;
+    background:var(--teal);
+    box-shadow:0 0 10px var(--teal);
+    flex-shrink:0;
+  }
+  .brand .tag{
+    font-family:'Space Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.08em;
+    color:var(--text-dim);
+    text-transform:uppercase;
+    margin-left:2px;
+  }
+  nav.links{
+    display:flex;
+    gap:32px;
+  }
+  nav.links a{
+    font-family:'Space Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--text-muted);
+    transition:color .15s ease;
+  }
+  nav.links a:hover{color:var(--text);}
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-family:'Space Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    padding:12px 22px;
+    border-radius:999px;
+    transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+    white-space:nowrap;
+    cursor:pointer;
+    border:none;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-teal{
+    background:var(--teal);
+    color:#06120d;
+    font-weight:700;
+  }
+  .btn-teal:hover{box-shadow:0 8px 24px rgba(47,230,180,0.25);}
+  .btn-ghost{
+    background:transparent;
+    color:var(--text);
+    border:1px solid var(--border-strong);
+  }
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal);}
+  .btn-grad{
+    background:var(--grad);
+    color:#fff;
+    font-weight:700;
+  }
+  .btn-grad:hover{box-shadow:0 8px 28px rgba(139,92,246,0.35);}
+
+  .nav-cta{display:flex;align-items:center;gap:16px;}
+
+  .burger{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    padding:6px;
+  }
+  .burger span{
+    width:20px;height:2px;background:var(--text);display:block;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:100px 28px 90px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    top:-160px;
+    right:-120px;
+    width:520px;height:520px;
+    background:radial-gradient(circle, rgba(139,92,246,0.16), rgba(236,72,153,0.06) 45%, transparent 70%);
+    filter:blur(10px);
+    pointer-events:none;
+  }
+  .hero-inner{
+    max-width:1120px;
+    margin:0 auto;
+    position:relative;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Space Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--teal);
+    margin-bottom:22px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:14px;height:1px;
+    background:var(--teal);
+  }
+  h1.hero-head{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:clamp(38px, 6vw, 64px);
+    line-height:1.06;
+    letter-spacing:-0.02em;
+    max-width:680px;
+  }
+  h1.hero-head .grad{
+    background:var(--grad);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .hero-sub{
+    margin-top:22px;
+    max-width:520px;
+    color:var(--text-muted);
+    font-size:16px;
+    line-height:1.65;
+  }
+  .hero-btns{
+    display:flex;
+    gap:14px;
+    margin-top:36px;
+    flex-wrap:wrap;
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section.tier{
+    padding:88px 28px;
+    border-top:1px solid var(--border);
+  }
+  .section-head{
+    max-width:640px;
+    margin-bottom:44px;
+  }
+  .section-head h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:clamp(26px,3.4vw,36px);
+    letter-spacing:-0.01em;
+    margin-top:14px;
+  }
+  .section-head p{
+    color:var(--text-muted);
+    margin-top:12px;
+    font-size:15px;
+    max-width:480px;
+  }
+  .note-badge{
+    display:inline-block;
+    margin-top:18px;
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:var(--text-muted);
+    border:1px dashed var(--border-strong);
+    border-radius:999px;
+    padding:8px 16px;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+    gap:18px;
+  }
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:26px 24px;
+    display:flex;
+    flex-direction:column;
+    transition:transform .18s ease, border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);border-color:var(--border-strong);}
+
+  .card h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:18px;
+  }
+  .price{
+    font-family:'Space Grotesk',sans-serif;
+    font-weight:700;
+    font-size:32px;
+    margin-top:12px;
+    color:var(--text);
+  }
+  .price .unit{
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:var(--text-dim);
+    display:block;
+    margin-top:4px;
+    font-weight:400;
+  }
+  .card ul{
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px solid var(--border);
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+    flex:1;
+  }
+  .card li{
+    font-size:13.5px;
+    color:var(--text-muted);
+    display:flex;
+    gap:8px;
+    line-height:1.5;
+  }
+  .card li::before{
+    content:'–';
+    color:var(--text-dim);
+    flex-shrink:0;
+  }
+
+  /* shine treatment: website + retainers */
+  .card.shine{
+    background:var(--surface-2);
+    border-color:rgba(139,92,246,0.22);
+    position:relative;
+  }
+  .card.shine::before{
+    content:'';
+    position:absolute;
+    top:0;left:0;right:0;
+    height:2px;
+    border-radius:var(--radius) var(--radius) 0 0;
+    background:var(--grad);
+  }
+  .card.shine:hover{
+    border-color:rgba(139,92,246,0.4);
+    box-shadow:0 12px 32px rgba(139,92,246,0.10);
+  }
+  .card.shine .price{
+    background:var(--grad);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+
+  /* flagship bundle card */
+  .card.flagship{
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:32px;
+    align-items:center;
+    background:linear-gradient(135deg, rgba(139,92,246,0.10), rgba(236,72,153,0.06));
+    border:1px solid rgba(139,92,246,0.35);
+    padding:34px 32px;
+  }
+  .card.flagship::before{height:0;}
+  .flagship-left h3{font-size:20px;}
+  .flagship-left ul{
+    border:none;padding-top:14px;margin-top:14px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 20px;
+  }
+  .flagship-right{
+    text-align:right;
+    min-width:200px;
+  }
+  .flagship-right .price{
+    font-size:38px;
+  }
+  .flagship-right .save{
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    color:var(--teal);
+    margin-top:6px;
+  }
+  @media (max-width:640px){
+    .card.flagship{grid-template-columns:1fr;text-align:left;}
+    .flagship-right{text-align:left;}
+    .flagship-left ul{grid-template-columns:1fr;}
+  }
+
+  .badge{
+    display:inline-block;
+    font-family:'Space Mono',monospace;
+    font-size:10px;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    padding:4px 10px;
+    border-radius:999px;
+    background:var(--teal-dim);
+    color:var(--teal);
+    margin-bottom:12px;
+    width:fit-content;
+  }
+
+  /* new skills — building treatment */
+  .card.building{
+    border:1px dashed var(--border-strong);
+    background:transparent;
+  }
+  .card.building .badge{
+    background:rgba(236,72,153,0.10);
+    color:var(--pink);
+  }
+
+  /* ---------- CONTACT ---------- */
+  .contact-box{
+    max-width:520px;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:32px;
+  }
+  .contact-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:16px 0;
+    border-bottom:1px solid var(--border);
+  }
+  .contact-row:last-child{border-bottom:none;}
+  .contact-label{
+    font-family:'Space Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--text-dim);
+  }
+  .contact-value{
+    font-family:'Space Mono',monospace;
+    font-size:14px;
+    color:var(--text-muted);
+    letter-spacing:0.04em;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--border);
+    padding:60px 28px 70px;
+    text-align:center;
+  }
+  footer p{
+    font-family:'Space Mono',monospace;
+    font-size:11px;
+    color:var(--text-dim);
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    margin-bottom:20px;
+  }
+
+  @media (max-width:780px){
+    nav.links{
+      position:fixed;
+      top:66px;left:0;right:0;
+      flex-direction:column;
+      background:var(--bg-soft);
+      border-bottom:1px solid var(--border);
+      padding:20px 28px;
+      gap:18px;
+      transform:translateY(-130%);
+      transition:transform .2s ease;
+    }
+    nav.links.open{transform:translateY(0);}
+    .burger{display:flex;}
+    .nav-cta .btn-teal{display:none;}
+  }
 </style>
 </head>
 <body>
 
-<div class="wrap">
-
-  <div class="topbar">
-    <a href="https://ashitdey.in" class="tb-logo">Ashit Dey</a>
-    <span class="tb-tag">Pricing</span>
+<header>
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span class="dot"></span>Ashit Dey<span class="tag">/ pricing</span></a>
+    <nav class="links" id="navLinks">
+      <a href="#one-time">One-time</a>
+      <a href="#website">Website</a>
+      <a href="#retainers">Retainers</a>
+      <a href="#new-skills">New skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-teal">Start a project</a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
+</header>
 
-  <section class="phero rv">
-    <p class="p-eyebrow">Rate Card</p>
-    <h1 class="p-h1">Simple, transparent <em>pricing.</em></h1>
-    <p class="p-sub">Video editing, videography, websites & brand creative — priced for how small businesses actually grow.</p>
-  </section>
+<main id="top">
 
-  <!-- INDIVIDUAL — ONE-TIME -->
-  <section class="psec">
-    <div class="psec-head rv">
-      <p class="sec-lbl">Individual services</p>
-      <h2 class="sec-h">One-time payments</h2>
-    </div>
-    <div class="pgrid">
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Video editing</p>
-        <p class="p-amt">₹3,500</p>
-        <p class="p-unit">per video</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>Short-form reel or social video</li>
-          <li>Color grading & audio mix</li>
-          <li>Subtitles & motion text</li>
-          <li>2 revision rounds</li>
-          <li>Delivered in 48 hours</li>
-        </ul>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Services &amp; pricing · Dwarka, Delhi</div>
+      <h1 class="hero-head">Start small.<br><span class="grad">Scale when ready.</span></h1>
+      <p class="hero-sub">Video, brand, web, and content strategy — priced across four tiers, from a single edit to a full monthly retainer. One person, no agency mark-up.</p>
+      <div class="hero-btns">
+        <a href="#one-time" class="btn btn-ghost">See pricing</a>
+        <a href="#contact" class="btn btn-grad">Start a project</a>
       </div>
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Videography</p>
-        <p class="p-amt">₹6,500</p>
-        <p class="p-unit">per shoot</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>Up to 3-hour shoot</li>
-          <li>Delhi NCR locations</li>
-          <li>Raw footage delivered</li>
-          <li>Same-day preview clip</li>
-        </ul>
-      </div>
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Website</p>
-        <p class="p-amt">₹15,000</p>
-        <p class="p-unit">one-time build</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>Custom design, 4–5 pages</li>
-          <li>Mobile responsive</li>
-          <li>Basic SEO setup</li>
-          <li>Contact form integration</li>
-          <li>1 month free support</li>
-        </ul>
-      </div>
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Brand creative</p>
-        <p class="p-amt">₹10,000</p>
-        <p class="p-unit">full brand kit</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>Logo (primary + variants)</li>
-          <li>Color palette & typography</li>
-          <li>Brand guidelines doc</li>
-          <li>10 social media templates</li>
-          <li>Business card design</li>
-        </ul>
-      </div>
-
     </div>
   </section>
 
-  <hr class="sec-rule">
-
-  <!-- INDIVIDUAL — MONTHLY -->
-  <section class="psec">
-    <div class="psec-head rv">
-      <p class="sec-lbl">Individual services</p>
-      <h2 class="sec-h">Monthly retainers</h2>
-    </div>
-    <div class="pgrid">
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Video editing</p>
-        <p class="p-amt">₹10,000</p>
-        <p class="p-unit">per month</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>4 short-form videos/month</li>
-          <li>1 long-form video/month</li>
-          <li>Color grading & audio</li>
-          <li>Subtitles & motion text</li>
-          <li>Priority 24hr turnaround</li>
-        </ul>
+  <!-- ONE-TIME -->
+  <section class="tier" id="one-time">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">One-time</div>
+        <h2>Pay per project</h2>
+        <p>No commitment — book what you need, when you need it.</p>
       </div>
+      <div class="grid">
 
-      <div class="pcard rv">
-        <p class="p-svc-name">Videography</p>
-        <p class="p-amt">₹10,000</p>
-        <p class="p-unit">per month</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>2 half-day shoots/month</li>
-          <li>Delhi NCR coverage</li>
-          <li>Same-day preview clips</li>
-          <li>Flexible scheduling</li>
-        </ul>
-      </div>
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Website care</p>
-        <p class="p-amt">₹2,500</p>
-        <p class="p-unit">per month</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>Unlimited content updates</li>
-          <li>Performance monitoring</li>
-          <li>Basic SEO maintenance</li>
-          <li>Monthly analytics report</li>
-          <li>Bug fixes included</li>
-        </ul>
-      </div>
-
-      <div class="pcard rv">
-        <p class="p-svc-name">Brand creative</p>
-        <p class="p-amt">₹5,500</p>
-        <p class="p-unit">per month</p>
-        <hr class="p-div">
-        <ul class="p-list">
-          <li>10 social media graphics</li>
-          <li>5 story templates/month</li>
-          <li>Campaign-specific assets</li>
-          <li>Monthly brand refresh</li>
-          <li>48-hour turnaround</li>
-        </ul>
-      </div>
-
-    </div>
-  </section>
-
-  <hr class="sec-rule">
-
-  <!-- BUNDLE — ONE-TIME -->
-  <section class="psec">
-    <div class="psec-head rv">
-      <p class="sec-lbl">Full bundle</p>
-      <h2 class="sec-h">All services — one-time payment</h2>
-    </div>
-    <div class="pbundle rv">
-      <span class="pb-badge">Save ₹5,001 vs individual pricing</span>
-      <div class="pb-grid">
-        <div>
-          <p class="p-svc-name">Full creative package</p>
-          <p class="pb-price">₹29,999</p>
-          <p class="pb-orig">vs ₹35,000 individually</p>
-        </div>
-        <div>
-          <ul class="p-list">
-            <li>1 video edited (reel-ready)</li>
-            <li>1 full shoot, up to 3 hours</li>
-            <li>Custom website, 4–5 pages</li>
-            <li>Complete brand kit</li>
-            <li>1 month post-delivery support</li>
-            <li>Priority communication</li>
+        <div class="card">
+          <h3>Video editing</h3>
+          <div class="price">₹2,999<span class="unit">3-video pack · ~₹1,000 each</span></div>
+          <ul>
+            <li>Short-form reels &amp; social videos</li>
+            <li>Colour grade + audio mix</li>
+            <li>Subtitles + motion text</li>
+            <li>2 revision rounds</li>
+            <li>Delivered in 48 hours</li>
           </ul>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <hr class="sec-rule">
-
-  <!-- BUNDLE — MONTHLY -->
-  <section class="psec">
-    <div class="psec-head rv">
-      <p class="sec-lbl">Full bundle</p>
-      <h2 class="sec-h">All services — monthly retainer</h2>
-    </div>
-    <div class="pbundle rv">
-      <span class="pb-badge">Save ₹5,001/month vs individual pricing</span>
-      <div class="pb-grid">
-        <div>
-          <p class="p-svc-name">Full creative retainer</p>
-          <p class="pb-price">₹22,999</p>
-          <p class="pb-orig">per month — vs ₹28,000 individually</p>
-        </div>
-        <div>
-          <ul class="p-list">
-            <li>4 videos edited/month</li>
-            <li>2 shoots/month</li>
-            <li>Website maintenance</li>
-            <li>10 brand graphics/month</li>
-            <li>Dedicated WhatsApp channel</li>
-            <li>Monthly strategy call (30 min)</li>
+        <div class="card">
+          <h3>Videography</h3>
+          <div class="price">₹4,999<span class="unit">up to a 2-hour shoot</span></div>
+          <ul>
+            <li>Dwarka &amp; nearby Delhi</li>
+            <li>Raw footage delivered</li>
+            <li>Same-day preview clip</li>
           </ul>
         </div>
+
+        <div class="card">
+          <h3>Brand identity kit</h3>
+          <div class="price">₹14,999<span class="unit">one-time build</span></div>
+          <ul>
+            <li>Logo + variants</li>
+            <li>Colour palette &amp; typography</li>
+            <li>Brand guidelines doc</li>
+            <li>10 social media templates</li>
+            <li>Business card design</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Graphic design</h3>
+          <div class="badge">New skill</div>
+          <div class="price">₹499<span class="unit">3 simple graphics</span></div>
+          <ul>
+            <li>Simple social post graphics</li>
+            <li>Quick turnaround</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="badge">Save ~₹4,000</div>
+          <h3>Full one-time bundle</h3>
+          <div class="price">₹18,999<span class="unit">vs ₹22,997 separately</span></div>
+          <ul>
+            <li>Video edit pack</li>
+            <li>Videography shoot</li>
+            <li>Brand identity kit</li>
+            <li>All in one, one payment</li>
+          </ul>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <footer class="rv">
-    <div class="ft-top">
-      <div>
-        <p class="ft-brand-name">Ashit Dey</p>
-        <p class="ft-brand-tag">Full-Stack Creative &middot; Delhi NCR</p>
+  <!-- WEBSITE -->
+  <section class="tier" id="website">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Standalone</div>
+        <h2>A different kind of build</h2>
+        <p>Websites are their own thing, separate from the creative work above.</p>
       </div>
-      <div class="ft-info">
-        <div class="ft-item">
-          <span class="ft-lbl">Instagram</span>
-          <a class="ft-val" href="https://instagram.com/ashitmov" target="_blank" rel="noopener">@ashitmov</a>
+      <div class="grid">
+
+        <div class="card shine">
+          <h3>Website build</h3>
+          <div class="price">₹19,999<span class="unit">one-time</span></div>
+          <ul>
+            <li>Custom design, 4–5 pages</li>
+            <li>Mobile responsive</li>
+            <li>Basic SEO setup</li>
+            <li>Contact form integration</li>
+            <li>1 month free support</li>
+          </ul>
         </div>
-        <div class="ft-item">
-          <span class="ft-lbl">Phone</span>
-          <span class="ft-val" id="phone-number">+91 8595701471</span>
-          <span class="ft-val" id="phone-number"></span>
+
+        <div class="card shine">
+          <h3>Website care</h3>
+          <div class="price">₹2,999<span class="unit">per month · optional add-on</span></div>
+          <ul>
+            <li>Unlimited content updates</li>
+            <li>Performance monitoring</li>
+            <li>Basic SEO maintenance</li>
+            <li>Monthly analytics report</li>
+            <li>Bug fixes included</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RETAINERS -->
+  <section class="tier" id="retainers">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Monthly</div>
+        <h2>Where the real work happens</h2>
+        <p>Ongoing, structured, and priced for consistency.</p>
+        <div class="note-badge">3-month minimum · or take the full bundle below for flexible 1–2 month terms</div>
+      </div>
+      <div class="grid">
+
+        <div class="card shine">
+          <h3>Video editing retainer</h3>
+          <div class="price">₹14,999<span class="unit">per month</span></div>
+          <ul>
+            <li>4 short-form + 1 long-form video/month</li>
+            <li>Colour grade &amp; audio</li>
+            <li>Subtitles &amp; motion text</li>
+            <li>Priority 24hr turnaround</li>
+          </ul>
+        </div>
+
+        <div class="card shine">
+          <h3>Videography retainer</h3>
+          <div class="price">₹14,999<span class="unit">per month</span></div>
+          <ul>
+            <li>2 shoots/month, up to 2hrs each</li>
+            <li>Dwarka &amp; nearby Delhi</li>
+            <li>Same-day preview clips</li>
+            <li>Flexible scheduling</li>
+          </ul>
+        </div>
+
+        <div class="card shine">
+          <h3>Creative strategist</h3>
+          <div class="price">₹17,999<span class="unit">per month</span></div>
+          <ul>
+            <li>Content strategy &amp; positioning</li>
+            <li>Full content structure &amp; calendar</li>
+            <li>Brainstorm &amp; ideation sessions</li>
+            <li>Ongoing social management</li>
+            <li>Minimal graphics support</li>
+          </ul>
+        </div>
+
+        <div class="card flagship">
+          <div class="flagship-left">
+            <div class="badge">No lock-in · save ~₹9,000/mo</div>
+            <h3>Full creative retainer</h3>
+            <ul>
+              <li>Everything above, combined</li>
+              <li>Dedicated WhatsApp channel</li>
+              <li>Monthly strategy call</li>
+              <li>Works for 1–2 month engagements too</li>
+            </ul>
+          </div>
+          <div class="flagship-right">
+            <div class="price">₹38,999<span class="unit">per month</span></div>
+            <div class="save">vs ₹47,997 booked separately</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SKILLS -->
+  <section class="tier" id="new-skills">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">New · still building</div>
+        <h2>Fresh skills, honest pricing</h2>
+        <p>Priced low on purpose, while the track record here catches up.</p>
+      </div>
+      <div class="grid">
+
+        <div class="card building">
+          <div class="badge">New</div>
+          <h3>Meta + Google ads management</h3>
+          <div class="price">₹1,999<span class="unit">per month, per platform · ₹2,999 for both</span></div>
+          <ul>
+            <li>Campaign setup &amp; monitoring</li>
+            <li>Basic optimisation</li>
+            <li>Simple performance reporting</li>
+          </ul>
+        </div>
+
+        <div class="card building">
+          <div class="badge">New</div>
+          <h3>Brand-creator outreach</h3>
+          <div class="price">₹999<span class="unit">per creator connect</span></div>
+          <ul>
+            <li>₹2,499 for a 3–5 creator campaign</li>
+            <li>Scoped to 5–10k, up to 20k IG</li>
+            <li>2–4k YouTube subs</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="tier" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Contact</div>
+        <h2>Let's talk</h2>
+        <p>Reach out directly — details below.</p>
+      </div>
+      <div class="contact-box">
+        <div class="contact-row">
+          <span class="contact-label">Number</span>
+          <span class="contact-value"> +91 8595701471—</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">ashit.dey207@gmail.com—</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">ashitmov—</span>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="ft-cta-wrap">
-      <a href="https://ashitdey.in" class="btn-gold">Take me back to him &nbsp;&#8594;</a>
-    </div>
+</main>
 
-    <p class="ft-copy">&copy; 2026 Ashit Dey. All rights reserved.</p>
-  </footer>
-
-</div>
+<footer>
+  <p>Still deciding? No pressure.</p>
+  <a href="https://ashitdey.in" class="btn btn-grad">Take me back to him !</a>
+</footer>
 
 <script>
-const rvEls = document.querySelectorAll('.rv');
-const io = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } });
-}, { threshold: 0.12 });
-rvEls.forEach(el => io.observe(el));
+  const burger = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
 </script>
 
 </body>
